@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "Tashan_Scispark_mcp": {
+      "command": "python",
+      "args": ["mcp_server.py"],
+      "cwd": "E:\\cli\\Tashan_Scispark_mcp-main",
+      "env": {
+        "PYTHONPATH": "E:\\cli\\Tashan_Scispark_mcp-main",
+        "PYTHONIOENCODING": "utf-8"
+      }
+    }
+  }
+}
